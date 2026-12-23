@@ -394,6 +394,27 @@
         toggle.setAttribute('aria-expanded', 'false');
       }));
     })();
+
+    // Scroll-spy — highlight the nav link of the section nearest the top.
+    (function () {
+      const links = Array.from(document.querySelectorAll('#main-nav a'));
+      const sections = links
+        .map(a => ({ id: a.getAttribute('href'), el: a }))
+        .filter(a => a.el && a.id.startsWith('#'))
+        .map(a => ({ href: a.id, node: document.querySelector(a.id) }))
+        .filter(a => a.node);
+      if (!sections.length) return;
+      const onScroll = () => {
+        let current = null, best = -Infinity;
+        sections.forEach(s => {
+          const top = s.node.getBoundingClientRect().top;
+          if (top <= 120 && top > best) { best = top; current = s.href; }
+        });
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === current));
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
   </script>
 </body>
 </html>

@@ -1,5 +1,10 @@
 # DESIGN.md — amena'lab
 
+> **Domain: TBD.** A dedicated domain will be bought for amena'lab (it will
+> *not* be `amenalab.eu`, which is the mother company's site). Until then the
+> canonical / OG / structured-data URLs in `index.html` point at the GitHub
+> Pages placeholder — update them when the domain is purchased.
+
 **amena'lab** is the rentable face of the Amena'gym showroom (Mexy, FR): a
 premium, fully-equipped training studio that coaches, personal trainers and
 performance specialists rent by the session. It is a *separate* brand from

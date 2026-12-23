@@ -306,6 +306,10 @@
             <li><span data-lang="fr">Testez nos machines en réel</span><span data-lang="en">Test our machines in real life</span></li>
             <li><span data-lang="fr">Puis finalisez sur Amena'gym</span><span data-lang="en">Then finalise on Amena'gym</span></li>
           </ul>
+          <p class="note">
+            <span data-lang="fr">Réservé aux clients de la société Amena'gym. Cette demande de visite du showroom leur est exclusivement destinée : les particuliers et les athlètes ne peuvent pas la solliciter.</span>
+            <span data-lang="en">Reserved for Amena'gym company customers. This showroom visit request is exclusively for them — individuals and athletes cannot request it.</span>
+          </p>
           <a class="btn btn-outline" href="https://www.amenagym.eu" target="_blank" rel="noopener">
             <span data-lang="fr">Découvrir Amena'gym</span><span data-lang="en">Discover Amena'gym</span>
           </a>
@@ -376,6 +380,25 @@
     </div>
   </footer>
 
+  <!-- ================= Booking widget — vcita LiveSite SDK ================= -->
+  <script type='text/javascript' charset='utf-8'>
+    window.liveSiteAsyncInit = function() {
+      LiveSite.init({
+        id : 'WI-V2J6G8V2KGYGLI14BNVT'
+      });
+    };
+    (function(d, s, id){
+      var js, fjs = d.getElementsByTagName(s)[0],
+          p = 'https://',
+          r = Math.floor(new Date().getTime() / 1000000);
+      if (d.getElementById(id)) {return;}
+      js = d.createElement(s); js.id = id;
+      js.setAttribute('data-categories', 'essential');
+      js.src = p + "d2ra6nuwn69ktl.cloudfront.net/assets/livesite.js?" + r;
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'livesite-jssdk'));
+  </script>
+
   <script>
     // Language toggle — FR default, persisted per viewer.
     (function () {
@@ -431,6 +454,19 @@
       };
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
+    })();
+
+    // Booking — open the vcita LiveSite widget on-page instead of redirecting.
+    // Every "Réserver / Book" link (hero, concept, pricing, CTA, header, footer)
+    // triggers the widget; if it hasn't loaded yet, the link still redirects.
+    (function () {
+      const BOOK = 'a[href*="live.vcita.com/site/m19difroaaiapa1d/online-scheduling"]';
+      document.querySelectorAll(BOOK).forEach(a => a.addEventListener('click', e => {
+        if (window.LiveSite && typeof LiveSite.show === 'function') {
+          e.preventDefault();
+          LiveSite.show();
+        }
+      }));
     })();
   </script>
 </body>

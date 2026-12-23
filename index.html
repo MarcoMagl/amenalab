@@ -9,14 +9,12 @@
   <meta property="og:site_name" content="Amena'lab">
   <meta property="og:title" content="Amena'lab — Studio d'entraînement à louer">
   <meta property="og:description" content="Louez un espace d'entraînement haut de gamme, tout équipé, au showroom Amena'gym de Mexy.">
-  <!-- NOTE: domain TBD — a dedicated domain will be bought for Amena'lab.
-       The URLs below (og:url, og:image, canonical, structured data) currently
-       point at the GitHub Pages placeholder and must be updated to the real
-       domain once purchased. -->
-  <meta property="og:url" content="https://marcomagl.github.io/amenalab/">
-  <meta property="og:image" content="https://marcomagl.github.io/amenalab/images/showroom/showroom-01.jpg">
+  <!-- Domain: amenalab.fr (purchased). Canonical / OG / structured-data URLs
+       below point at the live domain. -->
+  <meta property="og:url" content="https://amenalab.fr/">
+  <meta property="og:image" content="https://amenalab.fr/images/showroom/showroom-01.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://marcomagl.github.io/amenalab/">
+  <link rel="canonical" href="https://amenalab.fr/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -26,7 +24,7 @@
     "telephone": "+33620122489",
     "email": "contact@amenagym.fr",
     "address": { "@type": "PostalAddress", "streetAddress": "6 Rue de Belgique", "addressLocality": "Mexy", "postalCode": "54135", "addressCountry": "FR" },
-    "url": "https://marcomagl.github.io/amenalab/",
+    "url": "https://amenalab.fr/",
     "brand": { "@type": "Brand", "name": "Amena'gym" },
     "sameAs": [ "https://www.instagram.com/amenagym/", "https://www.facebook.com/p/Amenagym-100087584559846/" ]
   }
@@ -306,8 +304,15 @@
             <li><span data-lang="fr">Testez nos machines en réel</span><span data-lang="en">Test our machines in real life</span></li>
             <li><span data-lang="fr">Puis finalisez sur Amena'gym</span><span data-lang="en">Then finalise on Amena'gym</span></li>
           </ul>
+          <p class="note">
+            <span data-lang="fr">Réservé aux clients de la société Amena'gym. Cette demande de visite du showroom leur est exclusivement destinée : les particuliers et les athlètes ne peuvent pas la solliciter.</span>
+            <span data-lang="en">Reserved for Amena'gym company customers. This showroom visit request is exclusively for them — individuals and athletes cannot request it.</span>
+          </p>
           <a class="btn btn-outline" href="https://www.amenagym.eu" target="_blank" rel="noopener">
             <span data-lang="fr">Découvrir Amena'gym</span><span data-lang="en">Discover Amena'gym</span>
+          </a>
+          <a class="btn btn-primary" href="https://live.vcita.com/site/m19difroaaiapa1d/online-scheduling?category=p52d75w72wqeh6kh" target="_blank" rel="noopener">
+            <span data-lang="fr">Réserver</span><span data-lang="en">Book</span>
           </a>
         </div>
       </div>
@@ -376,6 +381,26 @@
     </div>
   </footer>
 
+  <!-- ================= Booking widget — vcita LiveSite SDK ================= -->
+  <script type='text/javascript' charset='utf-8'>
+    window.liveSiteAsyncInit = function() {
+      LiveSite.init({
+        id : 'WI-V2J6G8V2KGYGLI14BNVT',
+        engageButton : false
+      });
+    };
+    (function(d, s, id){
+      var js, fjs = d.getElementsByTagName(s)[0],
+          p = 'https://',
+          r = Math.floor(new Date().getTime() / 1000000);
+      if (d.getElementById(id)) {return;}
+      js = d.createElement(s); js.id = id;
+      js.setAttribute('data-categories', 'essential');
+      js.src = p + "d2ra6nuwn69ktl.cloudfront.net/assets/livesite.js?" + r;
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'livesite-jssdk'));
+  </script>
+
   <script>
     // Language toggle — FR default, persisted per viewer.
     (function () {
@@ -431,6 +456,19 @@
       };
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
+    })();
+
+    // Booking — open the vcita LiveSite widget on-page instead of redirecting.
+    // Every "Réserver / Book" link (hero, concept, pricing, CTA, header, footer)
+    // triggers the widget; if it hasn't loaded yet, the link still redirects.
+    (function () {
+      const BOOK = 'a[href*="live.vcita.com/site/m19difroaaiapa1d/online-scheduling"]';
+      document.querySelectorAll(BOOK).forEach(a => a.addEventListener('click', e => {
+        if (window.LiveSite && typeof LiveSite.show === 'function') {
+          e.preventDefault();
+          LiveSite.show();
+        }
+      }));
     })();
   </script>
 </body>

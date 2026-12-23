@@ -1,9 +1,8 @@
 # DESIGN.md — Amena'lab
 
-> **Domain: TBD.** A dedicated domain will be bought for Amena'lab (it will
-> *not* be `amenalab.eu`, which is the mother company's site). Until then the
-> canonical / OG / structured-data URLs in `index.html` point at the GitHub
-> Pages placeholder — update them when the domain is purchased.
+> **Domain: [`amenalab.fr`](https://amenalab.fr).** A dedicated domain for
+> Amena'lab (it is *not* `amenalab.eu`, which is the mother company's site).
+> Canonical / OG / structured-data URLs point at the live domain.
 
 **Amena'lab** is the rentable face of the Amena'gym showroom (Mexy, FR): a
 premium, fully-equipped training studio that coaches, personal trainers and

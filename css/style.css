@@ -218,6 +218,8 @@ body.en [data-lang="en"] { display: inline; }
 .price-card li { font-size: 0.92rem; color: var(--text); padding-left: 1.4rem; position: relative; }
 .price-card li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 6px; height: 6px; border-radius: 50%; background: var(--primary); }
 .price-card .btn { margin-top: auto; }
+.pc-actions { display: flex; flex-direction: column; gap: 0.7rem; margin-top: auto; }
+.pc-actions .btn { margin-top: 0; }
 .price-card .note {
   font-size: 0.8rem; color: var(--muted); line-height: 1.5;
   margin: 0 0 1.2rem; padding: 0.7rem 0.9rem;

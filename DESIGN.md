@@ -1,17 +1,17 @@
-# DESIGN.md — amena'lab
+# DESIGN.md — Amena'lab
 
-> **Domain: TBD.** A dedicated domain will be bought for amena'lab (it will
+> **Domain: TBD.** A dedicated domain will be bought for Amena'lab (it will
 > *not* be `amenalab.eu`, which is the mother company's site). Until then the
 > canonical / OG / structured-data URLs in `index.html` point at the GitHub
 > Pages placeholder — update them when the domain is purchased.
 
-**amena'lab** is the rentable face of the Amena'gym showroom (Mexy, FR): a
+**Amena'lab** is the rentable face of the Amena'gym showroom (Mexy, FR): a
 premium, fully-equipped training studio that coaches, personal trainers and
 performance specialists rent by the session. It is a *separate* brand from
 Amena'gym, but stays in the family.
 
 Where Amena'gym (the parent) is bright, airy and B2B — it *sells and installs*
-equipment — amena'lab is the *experience* of that equipment in use. So the
+equipment — Amena'lab is the *experience* of that equipment in use. So the
 direction inverts the parent's mood: **dark, focused, private-studio.** Think a
 boutique strength studio at night, not a retail floor. Same bones as the parent
 (Fraunces + DM Sans, warm-stone neutrals, hairlines not heavy shadows), but a
@@ -26,7 +26,7 @@ site comparisons.
 
 ## Colour
 
-amena'lab is **dark-forward**: the near-black base comes straight from the
+Amena'lab is **dark-forward**: the near-black base comes straight from the
 space's black rubber flooring and black/bronze equipment. Brass replaces green
 as the *action* colour so the two sites stay clearly different, while the family
 green survives as the "an Amena'gym space" signature — the visual link back to

@@ -220,6 +220,17 @@ body.en [data-lang="en"] { display: inline; }
 .price-card .btn { margin-top: auto; }
 .placeholder-note { font-size: 0.82rem; color: var(--muted); font-style: italic; margin-top: 1.6rem; text-align: center; }
 
+.amenagym-callout {
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+  margin-top: 2.5rem; padding: 2rem; border: 1px solid var(--line);
+  border-radius: var(--radius); background: var(--bg); flex-wrap: wrap;
+}
+.amenagym-callout-text { max-width: 640px; }
+.amenagym-callout h3 { font-size: 1.4rem; margin: 0 0 0.4rem; color: var(--brand); }
+.amenagym-callout p { color: var(--text); }
+.amenagym-callout .btn { flex-shrink: 0; }
+@media (max-width: 720px) { .amenagym-callout { flex-direction: column; align-items: flex-start; } }
+
 /* ------------------------------------------------------------ CTA band */
 .cta-band { background: var(--surface-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }

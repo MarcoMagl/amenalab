@@ -185,7 +185,7 @@ body.en [data-lang="en"] { display: inline; }
 .card .ci svg { width: 30px; height: 30px; }
 
 /* ------------------------------------------------------------ For whom */
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
 .pillar { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .pillar .n { font-family: var(--font-head); font-size: 2.4rem; color: var(--primary); line-height: 1; }
 .pillar h3 { font-size: 1.25rem; margin: 0.7rem 0 0.4rem; }
@@ -261,7 +261,8 @@ body.en [data-lang="en"] { display: inline; }
   .split { grid-template-columns: 1fr; gap: 2.5rem; }
   .sticky-media { position: static; }
   .sticky-media img { aspect-ratio: 16 / 10; }
-  .pillars, .pricing { grid-template-columns: 1fr; }
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .pricing { grid-template-columns: 1fr; }
   .amenities { grid-template-columns: repeat(2, 1fr); }
   .steps { grid-template-columns: 1fr; gap: 2rem; }
 }
@@ -274,6 +275,7 @@ body.en [data-lang="en"] { display: inline; }
 }
 
 @media (max-width: 460px) {
+  .pillars { grid-template-columns: 1fr; }
   .amenities { grid-template-columns: 1fr; }
   .wordmark .wl-a, .wordmark .wl-b { font-size: 1.25rem; }
   .hero-meta { gap: 1.3rem; }

@@ -130,7 +130,13 @@ body.en [data-lang="en"] { display: inline; }
 .lang-switch button.active { color: var(--ink); }
 .lang-switch .sep { color: var(--line); }
 
-.header-cta { display: inline-flex; }
+.header-nav { display: flex; align-items: center; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
+.header-nav a:not(.btn) {
+  color: var(--ink); font-weight: 500; font-size: 0.98rem;
+  letter-spacing: 0.01em; white-space: nowrap; transition: color 0.2s;
+}
+.header-nav a:not(.btn):hover { color: var(--primary); }
+.header-nav a.active { color: var(--primary); }
 .nav-toggle { display: none; }
 
 /* ------------------------------------------------------------ Hero */
@@ -179,7 +185,7 @@ body.en [data-lang="en"] { display: inline; }
 .card .ci svg { width: 30px; height: 30px; }
 
 /* ------------------------------------------------------------ For whom */
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
 .pillar { border-top: 1px solid var(--line); padding-top: 1.3rem; }
 .pillar .n { font-family: var(--font-head); font-size: 2.4rem; color: var(--primary); line-height: 1; }
 .pillar h3 { font-size: 1.25rem; margin: 0.7rem 0 0.4rem; }
@@ -201,7 +207,7 @@ body.en [data-lang="en"] { display: inline; }
 .amenity p { color: var(--muted); font-size: 0.85rem; }
 
 /* ------------------------------------------------------------ Pricing */
-.pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+.pricing { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
 .price-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem 1.7rem; display: flex; flex-direction: column; }
 .price-card.featured { border-color: var(--primary); background: var(--surface-2); }
 .price-card .tag { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--primary); }
@@ -240,16 +246,7 @@ body.en [data-lang="en"] { display: inline; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 3rem; padding-top: 1.8rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 
 /* ------------------------------------------------------------ Responsive */
-@media (max-width: 900px) {
-  .split { grid-template-columns: 1fr; gap: 2.5rem; }
-  .sticky-media { position: static; }
-  .sticky-media img { aspect-ratio: 16 / 10; }
-  .pillars, .pricing { grid-template-columns: 1fr; }
-  .amenities { grid-template-columns: repeat(2, 1fr); }
-  .steps { grid-template-columns: 1fr; gap: 2rem; }
-}
-
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   .nav-toggle { display: inline-flex; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; }
   .nav-toggle span { width: 24px; height: 2px; background: var(--ink); transition: 0.25s; }
   .header-nav {
@@ -258,17 +255,32 @@ body.en [data-lang="en"] { display: inline; }
     gap: 1rem; transform: translateY(-140%); transition: transform 0.3s; z-index: 40;
   }
   .header-nav.open { transform: translateY(0); }
-  .header-cta { display: none; }
+}
+
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; gap: 2.5rem; }
+  .sticky-media { position: static; }
+  .sticky-media img { aspect-ratio: 16 / 10; }
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .pricing { grid-template-columns: repeat(2, 1fr); }
+  .amenities { grid-template-columns: repeat(2, 1fr); }
+  .steps { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media (max-width: 720px) {
   .grid { grid-template-columns: 1fr; }
-  .amenities { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   .cta-inner { flex-direction: column; align-items: flex-start; }
+  .section { padding-block: 3.5rem; }
 }
 
 @media (max-width: 460px) {
+  .pillars { grid-template-columns: 1fr; }
+  .pricing { grid-template-columns: 1fr; }
   .amenities { grid-template-columns: 1fr; }
   .wordmark .wl-a, .wordmark .wl-b { font-size: 1.25rem; }
   .hero-meta { gap: 1.3rem; }
+  .section { padding-block: 2.75rem; }
 }
 
 /* Focus states for keyboard */

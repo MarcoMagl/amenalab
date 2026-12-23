@@ -167,6 +167,13 @@ body.en [data-lang="en"] { display: inline; }
 .hero-meta .m .k { font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: #b79a5b; }
 .hero-meta .m .v { font-family: var(--font-head); font-size: 1.15rem; color: #f2f1ea; }
 
+/* External amenalab.fr links — book a visit / rent the studio (hero) */
+.al-external { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.9rem; margin-top: 2.4rem; font-size: 0.92rem; color: #d7d7cd; }
+.al-external .label { letter-spacing: 0.12em; text-transform: uppercase; color: #b79a5b; font-size: 0.72rem; }
+.al-external a { color: #f2f1ea; border-bottom: 1px solid rgba(242,241,234,0.4); padding-bottom: 1px; }
+.al-external a:hover { border-color: #b79a5b; color: #b79a5b; }
+.al-external .sep { opacity: 0.5; }
+
 /* ------------------------------------------------------------ Section H2 */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
 .sticky-media { position: sticky; top: calc(var(--section) * 0.5); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
